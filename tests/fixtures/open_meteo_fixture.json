@@ -1,0 +1,4 @@
+{"hourly": {"time": ["2024-01-01T00:00", "2024-01-01T01:00"],
+ "temperature_2m": [-3.1, -3.4], "dew_point_2m": [-6.0, -6.2], "relative_humidity_2m": [80, 81],
+ "wind_speed_10m": [0.8, 1.1], "wind_direction_10m": [170, 190], "surface_pressure": [920.1, 920.4],
+ "boundary_layer_height": [85, 70]}}

@@ -1,0 +1,10 @@
+{"meta": {"found": 2}, "results": [
+ {"id": 8876, "name": "Almaty", "isMonitor": true, "provider": {"id": 119, "name": "AirNow"},
+  "coordinates": {"latitude": 43.25, "longitude": 76.93},
+  "sensors": [{"id": 25903, "parameter": {"id": 2, "name": "pm25"}}],
+  "datetimeFirst": {"utc": "2020-09-01T00:00:00Z"}, "datetimeLast": {"utc": "2025-11-14T10:00:00Z"}},
+ {"id": 1, "name": "Fixture short-lived sensor", "isMonitor": false, "provider": {"id": 2, "name": "Fixture"},
+  "coordinates": {"latitude": 43.2, "longitude": 76.9},
+  "sensors": [{"id": 9, "parameter": {"id": 2, "name": "pm25"}}],
+  "datetimeFirst": {"utc": "2025-01-01T00:00:00Z"}, "datetimeLast": {"utc": "2025-02-01T00:00:00Z"}}
+]}

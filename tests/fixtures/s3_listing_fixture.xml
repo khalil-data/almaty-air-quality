@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListBucketResult xmlns="http://s3.amazonaws.com/doc/2006-03-01/"><Name>fixture</Name><KeyCount>2</KeyCount><IsTruncated>true</IsTruncated><NextContinuationToken>abc</NextContinuationToken><Contents><Key>records/csv.gz/locationid=8876/year=2024/month=01/location-8876-20240101.csv.gz</Key></Contents><Contents><Key>records/csv.gz/locationid=8876/year=2024/month=01/location-8876-20240102.csv.gz</Key></Contents></ListBucketResult>
