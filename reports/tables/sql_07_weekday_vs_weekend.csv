@@ -1,0 +1,15 @@
+period,dow_sun0,day,complete_days,mean_pm25
+heating,0,Sun,91,44.4
+heating,1,Mon,98,48.0
+heating,2,Tue,104,45.2
+heating,3,Wed,100,44.6
+heating,4,Thu,97,44.5
+heating,5,Fri,100,47.8
+heating,6,Sat,97,46.6
+non-heating,0,Sun,88,12.6
+non-heating,1,Mon,85,12.4
+non-heating,2,Tue,88,11.9
+non-heating,3,Wed,89,12.1
+non-heating,4,Thu,91,12.6
+non-heating,5,Fri,88,12.8
+non-heating,6,Sat,94,13.1

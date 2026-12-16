@@ -1,0 +1,5 @@
+model,mae,rmse,mae_vs_persistence_pct,alert_precision,alert_recall
+persistence,7.79,13.75,0.0,0.69,0.69
+seasonal_naive,10.62,19.29,-36.3,0.6,0.59
+ridge,6.96,11.67,10.6,0.76,0.76
+gradient_boosting,6.87,11.94,11.8,0.79,0.76

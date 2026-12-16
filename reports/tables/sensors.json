@@ -1,0 +1,226 @@
+{
+  "label": "Low-cost sensors (indicative only)",
+  "correction": "PM2.5 = 0.524 x raw - 0.0862 x RH + 5.75",
+  "correction_source": "Barkjohn, Gantt and Clements (2021), Atmos. Meas. Tech. 14, 4617-4637, doi:10.5194/amt-14-4617-2021",
+  "locations": 186,
+  "by_provider": {
+    "AirGradient": 148,
+    "Clarity": 38
+  },
+  "first_day": "2024-04-24",
+  "last_day": "2026-12-15",
+  "sensor_hours": 1611533,
+  "valid_hours_pct": 87.1,
+  "flagged_impossible": 28892,
+  "flagged_spike": 366,
+  "flagged_stuck": 0,
+  "humidity_from_sensor_hours": 1117135,
+  "humidity_from_city_hours": 274027,
+  "humidity_missing_hours": 12772,
+  "bias_vs_reference": [
+    {
+      "provider": "AirGradient",
+      "scope": "all",
+      "sensors": 1,
+      "paired_days": 331,
+      "median_uncorrected_ratio": 1.45,
+      "median_corrected_ratio": 0.84,
+      "median_uncorrected_bias": 11.0,
+      "median_corrected_bias": -3.8,
+      "median_r": 0.94
+    },
+    {
+      "provider": "Clarity",
+      "scope": "all",
+      "sensors": 33,
+      "paired_days": 8935,
+      "median_uncorrected_ratio": 1.12,
+      "median_corrected_ratio": 0.62,
+      "median_uncorrected_bias": 2.3,
+      "median_corrected_bias": -8.5,
+      "median_r": 0.71
+    },
+    {
+      "provider": "Clarity",
+      "scope": "within 5 km",
+      "sensors": 6,
+      "paired_days": 1733,
+      "median_uncorrected_ratio": 1.08,
+      "median_corrected_ratio": 0.59,
+      "median_uncorrected_bias": 2.2,
+      "median_corrected_bias": -10.4,
+      "median_r": 0.84
+    }
+  ],
+  "clarity_calibration": {
+    "provider": "Clarity",
+    "scope": "within 5 km of 8876",
+    "sensors": 5,
+    "paired_days": 1655,
+    "formula": "reference = 6.52 + 0.700 x raw",
+    "slope": 0.7,
+    "intercept": 6.52,
+    "r2": 0.65,
+    "mae_raw": 7.3,
+    "mae_epa": 11.2,
+    "mae_calibrated": 7.3,
+    "mae_calibrated_leave_one_sensor_out": 7.9,
+    "reference_mean": 22.9,
+    "min_tracking_r": 0.5,
+    "left_out": [
+      {
+        "location_id": 2812716,
+        "name": "Ritz Palace",
+        "r": 0.18
+      }
+    ]
+  },
+  "elevation_source": "NASA SRTM 1 arc-second, Mapzen terrain tiles on AWS",
+  "winter": {
+    "window": "2025-12-01 to 2026-02-28",
+    "sensors": 121,
+    "by_provider": {
+      "AirGradient": 121
+    },
+    "sensor_days": 7260,
+    "sensor_days_above_who_24h": 6170,
+    "share_sensor_days_above_who_24h_pct": 85.0,
+    "sensor_days_above_who_24h_uncorrected": 6966,
+    "share_sensor_days_above_who_24h_pct_uncorrected": 96.0,
+    "median_sensor_mean": 37.4,
+    "median_sensor_mean_uncorrected": 67.5,
+    "highest_sensor_mean": 59.8,
+    "lowest_sensor_mean": 6.7,
+    "highest_sensor_mean_uncorrected": 110.8,
+    "lowest_sensor_mean_uncorrected": 7.2,
+    "worst": [
+      {
+        "location_id": 6175391,
+        "name": "Almaty 2 t/zh vokzaly",
+        "provider": "AirGradient",
+        "mean_pm25": 59.8,
+        "mean_pm25_uncorrected": 110.8,
+        "complete_days": 67,
+        "elevation_m": 755.0
+      },
+      {
+        "location_id": 6175365,
+        "name": "№11 orta mektep",
+        "provider": "AirGradient",
+        "mean_pm25": 54.1,
+        "mean_pm25_uncorrected": 100.1,
+        "complete_days": 67,
+        "elevation_m": 682.0
+      },
+      {
+        "location_id": 6175363,
+        "name": "№170 mektep",
+        "provider": "AirGradient",
+        "mean_pm25": 49.3,
+        "mean_pm25_uncorrected": 91.1,
+        "complete_days": 67,
+        "elevation_m": 681.0
+      },
+      {
+        "location_id": 6175723,
+        "name": "№107 mektep",
+        "provider": "AirGradient",
+        "mean_pm25": 49.3,
+        "mean_pm25_uncorrected": 90.6,
+        "complete_days": 66,
+        "elevation_m": 725.0
+      },
+      {
+        "location_id": 6175722,
+        "name": "№184 mektep",
+        "provider": "AirGradient",
+        "mean_pm25": 49.1,
+        "mean_pm25_uncorrected": 90.1,
+        "complete_days": 49,
+        "elevation_m": 767.0
+      }
+    ],
+    "cleanest": [
+      {
+        "location_id": 6175533,
+        "name": "Medeu",
+        "provider": "AirGradient",
+        "mean_pm25": 6.7,
+        "mean_pm25_uncorrected": 7.2,
+        "complete_days": 67,
+        "elevation_m": 1618.0
+      },
+      {
+        "location_id": 6175510,
+        "name": "№190 mektep",
+        "provider": "AirGradient",
+        "mean_pm25": 17.7,
+        "mean_pm25_uncorrected": 28.9,
+        "complete_days": 67,
+        "elevation_m": 1192.0
+      },
+      {
+        "location_id": 6175487,
+        "name": "Ermensai (Juldyz – Ortalyq)",
+        "provider": "AirGradient",
+        "mean_pm25": 18.0,
+        "mean_pm25_uncorrected": 30.1,
+        "complete_days": 67,
+        "elevation_m": 1131.0
+      },
+      {
+        "location_id": 6175507,
+        "name": "№47 mektep",
+        "provider": "AirGradient",
+        "mean_pm25": 19.6,
+        "mean_pm25_uncorrected": 33.4,
+        "complete_days": 66,
+        "elevation_m": 1148.0
+      },
+      {
+        "location_id": 6199865,
+        "name": "№193 mektep",
+        "provider": "AirGradient",
+        "mean_pm25": 19.7,
+        "mean_pm25_uncorrected": 33.9,
+        "complete_days": 46,
+        "elevation_m": 670.0
+      }
+    ],
+    "worst_uncorrected_ids": [
+      6175391,
+      6175365,
+      6175363,
+      6175723,
+      6175721
+    ],
+    "cleanest_uncorrected_ids": [
+      6175533,
+      6175510,
+      6175487,
+      6175507,
+      6199865
+    ],
+    "gradient": {
+      "sensors": 121,
+      "latitude_rho": 0.71,
+      "latitude_p": 1.1360448624289825e-19,
+      "elevation_rho": -0.78,
+      "elevation_p": 1.1911318012483594e-25,
+      "latitude_rho_uncorrected": 0.71,
+      "latitude_p_uncorrected": 1.1779110079581592e-19,
+      "elevation_rho_uncorrected": -0.78,
+      "elevation_p_uncorrected": 1.2161611418731908e-25,
+      "latitude_vs_elevation_rho": -0.96,
+      "elevation_partial_rho": -0.49,
+      "latitude_partial_rho": -0.21,
+      "highest_sensor_left_out": "Medeu",
+      "elevation_rho_without_highest": -0.77,
+      "latitude_rho_without_highest": 0.7,
+      "elevation_min_m": 644.0,
+      "elevation_max_m": 1618.0,
+      "rank_agreement_rho": 1.0
+    },
+    "min_complete_days": 30
+  }
+}

@@ -1,0 +1,187 @@
+location_id,name,provider,lat,lon,first_day,last_day,complete_days,distance_to_reference_km,data_class,elevation_m
+2812550,Almaty Arena,Clarity,43.26408,76.81688,2024-04-24,2024-12-05,151,9.3,"low-cost, indicative",754.0
+2812555,Magnum Besagash,Clarity,43.29222,77.01218,2024-04-24,2024-07-06,45,7.9,"low-cost, indicative",729.0
+2812561,CHP,Clarity,43.29161,76.80437,2024-04-24,2025-10-15,344,11.1,"low-cost, indicative",765.0
+2812563,School 137,Clarity,43.31676,76.91084,2024-04-24,2025-08-31,293,7.3,"low-cost, indicative",713.0
+2812565,Kokzhiyek-63,Clarity,43.35813,76.9229,2024-04-24,2025-11-30,353,11.7,"low-cost, indicative",678.0
+2812576,EkoPost,Clarity,43.24966,76.8056,2024-04-24,2025-10-16,331,10.2,"low-cost, indicative",767.0
+2812620,Alatau,Clarity,43.17658,76.89771,2024-04-24,2025-10-16,321,8.9,"low-cost, indicative",1065.0
+2812632,Elaman 105 St.,Clarity,43.36861,76.94705,2024-04-24,2025-11-28,354,12.9,"low-cost, indicative",670.0
+2812635,Atyrau 54,Clarity,43.29678,76.99159,2024-04-24,2025-10-16,341,6.9,"low-cost, indicative",726.0
+2812649,Shamiyeva St.,Clarity,43.28323,76.92753,2024-04-24,2025-12-01,256,3.4,"low-cost, indicative",742.0
+2812651,Kokkainar Micro,Clarity,43.29076,76.84123,2024-04-24,2025-10-16,330,8.4,"low-cost, indicative",738.0
+2812676,Suiynbay-55,Clarity,43.37664,76.99055,2024-04-24,2025-11-28,0,14.6,"low-cost, indicative",658.0
+2812687,KBTU,Clarity,43.25348,76.94537,2024-04-24,2025-10-16,295,1.2,"low-cost, indicative",815.0
+2812689,Iliyski trakt,Clarity,43.34158,76.98193,2024-04-24,2025-10-16,329,10.7,"low-cost, indicative",681.0
+2812690,School 187,Clarity,43.18579,76.82848,2024-04-24,2025-10-16,247,11.2,"low-cost, indicative",932.0
+2812691,169 School,Clarity,43.29713,76.8611,2024-04-24,2025-10-16,173,7.5,"low-cost, indicative",732.0
+2812716,Ritz Palace,Clarity,43.22833,76.96028,2024-04-24,2025-10-16,241,3.6,"low-cost, indicative",939.0
+2812717,Mamyr-3,Clarity,43.21431,76.8555,2024-04-24,2025-10-16,294,7.5,"low-cost, indicative",881.0
+2812718,Gymnasium 39,Clarity,43.34819,76.8433,2024-04-24,2025-10-16,324,12.8,"low-cost, indicative",697.0
+2812726,Hospital-7,Clarity,43.23396,76.80013,2024-04-24,2025-10-16,335,10.8,"low-cost, indicative",778.0
+2812749,Ryskulova 81,Clarity,43.27865,76.90347,2024-04-24,2025-10-16,328,3.6,"low-cost, indicative",744.0
+2812751,School 77,Clarity,43.21846,76.94964,2024-04-24,2025-10-16,331,4.1,"low-cost, indicative",955.0
+2812753,School 190,Clarity,43.15476,76.8992,2024-04-24,2025-10-16,275,11.2,"low-cost, indicative",1202.0
+2812756,School 175,Clarity,43.19957,76.85428,2024-04-24,2025-05-12,246,8.6,"low-cost, indicative",933.0
+2812769,Nicolas International chain of wineries,Clarity,43.19365,76.90963,2024-04-24,2025-10-16,332,6.8,"low-cost, indicative",987.0
+2812775,School 192,Clarity,43.17203,76.85234,2024-04-24,2025-10-16,336,11.0,"low-cost, indicative",1065.0
+2812784,Respublika 4,Clarity,43.2368,76.94481,2024-04-24,2025-10-16,335,2.1,"low-cost, indicative",885.0
+2812788,Magnum-273,Clarity,43.25074,76.82301,2024-04-24,2024-08-09,66,8.8,"low-cost, indicative",759.0
+2812792,Kotelnikova St.,Clarity,43.3104,76.94217,2024-04-24,2025-11-30,318,6.5,"low-cost, indicative",710.0
+2812809,AsiaFood,Clarity,43.24283,76.82872,2024-04-24,2025-10-16,332,8.4,"low-cost, indicative",776.0
+2812821,School 160,Clarity,43.33584,76.91287,2024-04-24,2025-03-24,219,9.3,"low-cost, indicative",698.0
+2812826,Zhetysu 47,Clarity,43.29171,76.9898,2024-04-24,2025-10-16,336,6.4,"low-cost, indicative",736.0
+2812831,"Road, Almaty Industrial Zone",Clarity,43.31652,76.80429,2024-04-24,2025-10-16,78,12.5,"low-cost, indicative",760.0
+2812833,DIS-7,Clarity,43.20533,76.77692,2024-04-24,2025-10-16,325,13.6,"low-cost, indicative",805.0
+2819013,Nurly street,Clarity,43.2288,76.77749,2024-04-28,2025-10-07,4,12.7,"low-cost, indicative",773.0
+2819078,Shkola-Gimnaziya 152,Clarity,43.30173,76.87217,2024-04-28,2025-10-12,1,7.2,"low-cost, indicative",727.0
+3124030,Ippodrom,Clarity,43.30778,76.92324,2024-10-13,2025-08-01,0,6.1,"low-cost, indicative",713.0
+3126921,School 186,Clarity,43.19148,76.80284,2024-10-13,2025-09-06,0,12.4,"low-cost, indicative",871.0
+3243331,Qapparov köşesı (akbota.info),AirGradient,43.210652653212826,76.94650052599252,2024-11-08,2026-02-11,421,4.9,"low-cost, indicative",965.0
+5473573,Roxanne,AirGradient,43.245455,76.955559,2025-08-18,2025-09-10,10,2.1,"low-cost, indicative",863.0
+6142363,Almaty,AirGradient,43.2269,76.8834,2025-11-25,2025-12-02,0,4.8,"low-cost, indicative",849.0
+6152135,Almaty,AirGradient,43.232633,76.878267,2025-12-04,2025-12-04,0,4.8,"low-cost, indicative",838.0
+6158096,№182 mektep-gimnaziya,AirGradient,43.281,76.824,2025-12-09,2026-12-15,241,9.2,"low-cost, indicative",756.0
+6161924,Almaty Arena,AirGradient,43.2639,76.8193,2025-12-12,2026-12-15,357,9.1,"low-cost, indicative",752.0
+6174362,Abai – Seifullin,AirGradient,43.241181,76.933831,2025-12-22,2026-12-15,353,1.3,"low-cost, indicative",841.0
+6174363,GATOB,AirGradient,43.2497,76.9458,2025-12-22,2026-12-15,356,1.2,"low-cost, indicative",829.0
+6174364,Alma City,AirGradient,43.2213,76.7846,2025-12-22,2026-12-15,358,12.4,"low-cost, indicative",787.0
+6175361,Altai 2,AirGradient,43.3503,76.9888,2025-12-23,2026-12-15,343,11.8,"low-cost, indicative",676.0
+6175362,AKPTiT kolledj,AirGradient,43.3958,76.9865,2025-12-23,2026-12-15,357,16.5,"low-cost, indicative",644.0
+6175363,№170 mektep,AirGradient,43.3364,76.9775,2025-12-23,2026-12-15,357,10.0,"low-cost, indicative",681.0
+6175364,№16 äskeri qalaşıq (Süyinbai d.),AirGradient,43.3695,76.9869,2025-12-23,2026-12-15,357,13.7,"low-cost, indicative",663.0
+6175365,№11 orta mektep,AirGradient,43.3454,76.9588,2025-12-23,2026-12-15,356,10.5,"low-cost, indicative",682.0
+6175366,№31 orta mektep,AirGradient,43.3253,76.9676,2025-12-23,2026-12-15,356,8.6,"low-cost, indicative",697.0
+6175367,№44 mektep-gimnaziya,AirGradient,43.3439,77.0072,2025-12-23,2026-12-15,247,11.8,"low-cost, indicative",682.0
+6175368,№168 Balabaqşa,AirGradient,43.3105,76.8742,2025-12-23,2026-12-15,347,7.9,"low-cost, indicative",725.0
+6175369,№179 mektep,AirGradient,43.3382,76.8995,2025-12-23,2026-12-15,356,9.8,"low-cost, indicative",694.0
+6175371,№128 Balabaqşasy (Şekspir k-si),AirGradient,43.3575,76.9354,2025-12-23,2026-12-15,356,11.6,"low-cost, indicative",683.0
+6175385,Ainabulaq (Jumabayev k-si),AirGradient,43.3238,76.9111,2025-12-23,2026-12-15,344,8.1,"low-cost, indicative",709.0
+6175386,Jas Qanat,AirGradient,43.3251,76.9866,2025-12-23,2026-12-15,357,9.2,"low-cost, indicative",687.0
+6175387,Jambyl – Nurmaqov,AirGradient,43.2452,76.9075,2025-12-23,2026-12-15,346,2.1,"low-cost, indicative",804.0
+6175388,Qazybek bi – Nurmaqov,AirGradient,43.2537,76.9064,2025-12-23,2026-12-15,356,2.0,"low-cost, indicative",789.0
+6175389,Sairan (Ötegen batyr k-si),AirGradient,43.2414,76.8608,2025-12-23,2026-12-15,356,5.8,"low-cost, indicative",795.0
+6175390,Qalalyq kardiologiya ortalyğı,AirGradient,43.2536,76.9283,2025-12-23,2026-12-15,355,0.2,"low-cost, indicative",797.0
+6175391,Almaty 2 t/zh vokzaly,AirGradient,43.2734,76.939,2025-12-23,2026-12-15,354,2.4,"low-cost, indicative",755.0
+6175392,№153 mektep-gimnaziya,AirGradient,43.2209,76.8362,2025-12-23,2026-12-15,357,8.5,"low-cost, indicative",837.0
+6175393,Bökeikhanov – Aerodromnyi t. k-si,AirGradient,43.274,76.9108,2025-12-23,2026-12-15,289,2.9,"low-cost, indicative",754.0
+6175394,№157 mektep,AirGradient,43.2197,76.8015,2025-12-23,2026-12-15,355,11.1,"low-cost, indicative",797.0
+6175395,№166 litsei,AirGradient,43.2604,76.8725,2025-12-23,2026-12-15,357,4.8,"low-cost, indicative",761.0
+6175396,№151 mektep,AirGradient,43.2811,76.8806,2025-12-23,2026-12-15,351,5.2,"low-cost, indicative",751.0
+6175397,Sairan (Qarasai Batyr k-si),AirGradient,43.2466,76.8681,2025-12-23,2026-12-15,224,5.2,"low-cost, indicative",781.0
+6175398,№174 mektep-gimnaziya,AirGradient,43.21574,76.791652,2025-12-23,2026-12-15,355,12.0,"low-cost, indicative",798.0
+6175399,Jetisu 2,AirGradient,43.2227,76.8467,2025-12-23,2026-12-15,357,7.6,"low-cost, indicative",845.0
+6175400,№154 mektep,AirGradient,43.2509,76.8338,2025-12-23,2026-12-15,357,7.9,"low-cost, indicative",766.0
+6175401,"Aqbulak, 7",AirGradient,43.2427,76.8175,2025-12-23,2026-12-15,357,9.3,"low-cost, indicative",768.0
+6175485,Köktem şipazhaiy,AirGradient,43.2018,76.9368,2025-12-23,2026-12-15,356,5.7,"low-cost, indicative",1007.0
+6175486,Mega Park,AirGradient,43.2634,76.9319,2025-12-23,2026-12-15,356,1.2,"low-cost, indicative",773.0
+6175487,Ermensai (Juldyz – Ortalyq),AirGradient,43.168,76.9163,2025-12-23,2026-12-15,294,9.5,"low-cost, indicative",1131.0
+6175489,Kerei Janibek k-si – Gornyi t.,AirGradient,43.2362,76.9652,2025-12-23,2026-12-15,356,3.3,"low-cost, indicative",933.0
+6175491,№163 litsei,AirGradient,43.2204,76.9544,2025-12-23,2026-12-15,272,4.1,"low-cost, indicative",963.0
+6175492,Tastybulaq (Kazgiprozem),AirGradient,43.1729,76.8154,2025-12-23,2026-12-15,349,12.9,"low-cost, indicative",989.0
+6175493,Duman (Arys k-si),AirGradient,43.2777,77.0055,2025-12-23,2026-12-15,355,6.6,"low-cost, indicative",769.0
+6175494,Asqarov k-si,AirGradient,43.1952,76.8645,2025-12-23,2026-12-15,348,8.4,"low-cost, indicative",967.0
+6175495,Respublika saraiy,AirGradient,43.24293,76.957006,2025-12-23,2026-12-15,355,2.4,"low-cost, indicative",871.0
+6175496,Qazaqfilm (Baiydosov k-si),AirGradient,43.1933,76.9035,2025-12-23,2026-12-15,357,7.0,"low-cost, indicative",990.0
+6175497,№12 Qalalyq emhana,AirGradient,43.2355,76.9113,2025-12-23,2026-12-15,357,2.5,"low-cost, indicative",834.0
+6175498,"QazTSIK, №40 mektep",AirGradient,43.3782,76.8364,2025-12-23,2026-12-15,357,15.9,"low-cost, indicative",681.0
+6175500,№86 mektep-gimnaziya,AirGradient,43.219879,76.859159,2025-12-23,2026-12-15,356,6.9,"low-cost, indicative",867.0
+6175502,Mamyr 1,AirGradient,43.2114,76.8434,2025-12-23,2026-12-15,357,8.5,"low-cost, indicative",880.0
+6175503,Narxoz University,AirGradient,43.214577,76.871985,2025-12-23,2026-12-15,341,6.4,"low-cost, indicative",898.0
+6175504,Ońtústik saıabaǵy | MOST hub,AirGradient,43.2103,76.9083,2025-12-23,2026-12-15,356,5.1,"low-cost, indicative",920.0
+6175505,№116 mektep,AirGradient,43.2255,76.8685,2025-12-23,2026-12-15,357,5.9,"low-cost, indicative",851.0
+6175507,№47 mektep,AirGradient,43.1919,76.9681,2025-12-23,2026-12-15,305,7.4,"low-cost, indicative",1148.0
+6175508,Almaty oblystyq №1 balalar uyi,AirGradient,43.201,76.9136,2025-12-23,2026-12-15,357,5.9,"low-cost, indicative",950.0
+6175510,№190 mektep,AirGradient,43.1573,76.9017,2025-12-23,2026-12-15,325,10.9,"low-cost, indicative",1192.0
+6175511,"Irgeli, orta mektep",AirGradient,43.2421,76.7622,2025-12-23,2026-12-15,223,13.7,"low-cost, indicative",770.0
+6175512,Ermensai (Araily k-si),AirGradient,43.1885,76.9304,2025-12-23,2026-12-15,324,7.2,"low-cost, indicative",1045.0
+6175514,№7 Su Elektr Stansiäsy,AirGradient,43.1658,76.8962,2025-12-23,2026-12-15,346,10.1,"low-cost, indicative",1116.0
+6175515,Ortalyq demalys sayabağy,AirGradient,43.2645,76.9727,2025-12-23,2026-12-15,357,3.6,"low-cost, indicative",790.0
+6175516,Perzenthana (Basenov 2a),AirGradient,43.2221,76.8994,2025-12-23,2026-12-15,300,4.3,"low-cost, indicative",878.0
+6175518,"Bereke auyly, Beisebaev atyndaǵy orta mektep",AirGradient,43.3711,76.7114,2025-12-23,2026-12-15,347,22.1,"low-cost, indicative",684.0
+6175520,Raiymbek - Jangeldin,AirGradient,43.2714,76.9568,2025-12-23,2026-12-15,349,2.9,"low-cost, indicative",763.0
+6175521,Almaty şipazhaiy,AirGradient,43.1759,76.8726,2025-12-23,2026-12-15,357,9.8,"low-cost, indicative",1061.0
+6175522,Rahat Konditerlik fabrikasy,AirGradient,43.263037,76.957877,2025-12-23,2026-12-15,353,2.4,"low-cost, indicative",789.0
+6175523,№200 mektep-gimnaziya,AirGradient,43.198,76.7905,2025-12-23,2026-12-15,347,12.9,"low-cost, indicative",838.0
+6175524,№206 mektep-gimnaziya,AirGradient,43.208327,76.819198,2025-12-23,2026-12-15,351,10.3,"low-cost, indicative",851.0
+6175526,Qarağaily (Nadirov k-si),AirGradient,43.1833,76.8416,2025-12-23,2026-12-15,356,10.6,"low-cost, indicative",977.0
+6175528,Samal 1,AirGradient,43.2358,76.9518,2025-12-23,2026-12-15,357,2.5,"low-cost, indicative",899.0
+6175529,Baitursynov k-si,AirGradient,43.231494,76.934146,2025-12-23,2026-12-15,353,2.4,"low-cost, indicative",875.0
+6175530,Zharokov - Mynbayev st.,AirGradient,43.2374,76.8995,2025-12-23,2026-12-15,352,3.1,"low-cost, indicative",820.0
+6175533,Medeu,AirGradient,43.1642,77.0494,2025-12-23,2026-12-15,356,13.7,"low-cost, indicative",1618.0
+6175707,Orbita 1 (Navoi k-si),AirGradient,43.2035,76.8869,2025-12-23,2026-12-15,357,6.6,"low-cost, indicative",950.0
+6175708,№170 Böbekjai balabaqşasy,AirGradient,43.3115,76.9015,2025-12-23,2026-12-15,355,6.9,"low-cost, indicative",718.0
+6175709,"Belbulak, №32 mektep",AirGradient,43.3121,77.098,2025-12-23,2026-12-15,356,15.0,"low-cost, indicative",774.0
+6175710,Prezident sayabağı,AirGradient,43.1944,76.8876,2025-12-23,2026-12-15,350,7.4,"low-cost, indicative",987.0
+6175711,"Kyrgauyldy auyly, Orta mektep",AirGradient,43.1793,76.7701,2025-12-23,2026-12-15,356,15.4,"low-cost, indicative",894.0
+6175712,"Tuzdybastau, №13 mektep",AirGradient,43.3239,77.0644,2025-12-23,2026-12-15,350,13.4,"low-cost, indicative",707.0
+6175713,"Gūldala, №21 mektep",AirGradient,43.3516,77.0573,2025-12-23,2026-12-15,352,15.0,"low-cost, indicative",691.0
+6175714,Tereńqur,AirGradient,43.2179,76.9693,2025-12-23,2026-12-15,348,5.0,"low-cost, indicative",1003.0
+6175715,Jañaturmys (Altynsarin k-si),AirGradient,43.174919,76.788939,2025-12-23,2026-12-15,322,14.4,"low-cost, indicative",963.0
+6175716,№98 mektep,AirGradient,43.2886,76.9765,2025-12-23,2026-12-15,325,5.4,"low-cost, indicative",736.0
+6175717,Nurtau golf club,AirGradient,43.1934,76.8186,2025-12-23,2026-12-15,334,11.3,"low-cost, indicative",884.0
+6175718,Saiyalı (Avtotsón),AirGradient,43.3038,76.837,2025-12-23,2026-12-15,351,9.5,"low-cost, indicative",744.0
+6175719,№162 mektep,AirGradient,43.3118,76.9557,2025-12-23,2026-12-15,353,6.8,"low-cost, indicative",707.0
+6175720,№112 mektep,AirGradient,43.2937,76.9154,2025-12-23,2026-12-15,352,4.7,"low-cost, indicative",737.0
+6175721,№171 mektep,AirGradient,43.2718,76.8449,2025-12-23,2026-12-15,354,7.3,"low-cost, indicative",751.0
+6175722,№184 mektep,AirGradient,43.2465,76.7918,2025-12-23,2026-12-15,237,11.3,"low-cost, indicative",767.0
+6175723,№107 mektep,AirGradient,43.2958,76.9374,2025-12-23,2026-07-29,214,4.8,"low-cost, indicative",725.0
+6175837,Duman 2 (Mercur Grad),AirGradient,43.2885,77.004,2025-12-24,2026-12-15,345,7.1,"low-cost, indicative",743.0
+6186958,"Almaty, Dostyk 300/60",AirGradient,43.2226,76.9759,2026-01-02,2026-12-12,229,4.9,"low-cost, indicative",1021.0
+6198159,Almaty Museum of Arts,AirGradient,43.2267,76.9492,2026-01-12,2026-12-15,336,3.3,"low-cost, indicative",932.0
+6199332,Al Farabi Universiteti,AirGradient,43.2267,76.9217,2026-01-13,2026-12-15,314,3.0,"low-cost, indicative",865.0
+6199784,Almağül (Serkebaev – Strauss),AirGradient,43.2049,76.8999,2026-01-13,2026-12-15,328,5.9,"low-cost, indicative",944.0
+6199785,5-şi şağyn audan,AirGradient,43.2337,76.8642,2026-01-13,2026-12-15,334,5.8,"low-cost, indicative",821.0
+6199786,Aqbulaq (Baiqonyrov k-si),AirGradient,43.2636,76.8336,2026-01-13,2026-12-15,335,8.0,"low-cost, indicative",751.0
+6199787,Äskeri qalaşıq,AirGradient,43.3615,76.9653,2026-01-13,2026-12-15,336,12.4,"low-cost, indicative",668.0
+6199788,Aqjar (Medeubekov k-si),AirGradient,43.1826,76.7916,2026-01-13,2026-08-31,154,13.7,"low-cost, indicative",913.0
+6199789,Aport Mall East,AirGradient,43.3148,77.0216,2026-01-13,2026-12-15,336,10.1,"low-cost, indicative",712.0
+6199790,"Abaı auyly, №2 mektep",AirGradient,43.2015,76.7636,2026-01-13,2026-08-31,226,14.7,"low-cost, indicative",813.0
+6199865,№193 mektep,AirGradient,43.373,76.9431,2026-01-13,2026-12-15,336,13.4,"low-cost, indicative",670.0
+6199866,Maqataev – Muratbaev,AirGradient,43.2618,76.9186,2026-01-13,2026-12-15,336,1.4,"low-cost, indicative",777.0
+6199867,Bekmahanov – Süyinbai,AirGradient,43.3461,76.971271,2026-01-13,2026-12-15,336,10.9,"low-cost, indicative",677.0
+6199868,Ayajan (Talas k-si),AirGradient,43.3179,76.9374,2026-01-13,2026-12-15,330,7.3,"low-cost, indicative",705.0
+6199869,№4 Qalalyq emhana (Orbita 3),AirGradient,43.2019,76.8766,2026-01-13,2026-12-15,336,7.2,"low-cost, indicative",952.0
+6199870,№178 mektep,AirGradient,43.2499,76.8143,2026-01-13,2026-12-15,336,9.5,"low-cost, indicative",766.0
+6199871,№42 mektep,AirGradient,43.2373,76.8333,2026-01-13,2026-12-15,329,8.1,"low-cost, indicative",791.0
+6199872,№63 orta mektep,AirGradient,43.2169,76.8901,2026-01-13,2026-12-15,335,5.2,"low-cost, indicative",896.0
+6199873,Kensai (Şoqai k-si),AirGradient,43.2662,76.986,2026-01-13,2026-12-15,336,4.7,"low-cost, indicative",808.0
+6199874,№142 mektep,AirGradient,43.3611,76.9966,2026-01-13,2026-12-15,336,13.1,"low-cost, indicative",663.0
+6199876,№85 mektep,AirGradient,43.3549,76.9524,2026-01-13,2026-12-15,336,11.5,"low-cost, indicative",678.0
+6199877,№61 mektep,AirGradient,43.3299,76.9477,2026-01-13,2026-12-15,336,8.7,"low-cost, indicative",695.0
+6199878,Jumysşy kenti (Krylov k-si),AirGradient,43.2735,76.8904,2026-01-13,2026-12-15,336,4.0,"low-cost, indicative",749.0
+6199879,Nuriddin (Arystanbab k-si),AirGradient,43.1868,76.8599,2026-01-13,2026-12-15,333,9.3,"low-cost, indicative",994.0
+6199880,Baým toǵaıy,AirGradient,43.2939,76.9449,2026-01-13,2026-12-15,335,4.7,"low-cost, indicative",729.0
+6199881,№17 mektep,AirGradient,43.3144,76.9657,2026-01-13,2026-12-15,329,7.4,"low-cost, indicative",703.0
+6199882,№156 mektep,AirGradient,43.3224,76.8863,2026-01-13,2026-12-15,333,8.5,"low-cost, indicative",716.0
+6199883,№14 mektep,AirGradient,43.2607,76.8858,2026-01-13,2026-12-15,331,3.8,"low-cost, indicative",764.0
+6199884,Ortalyq stadion,AirGradient,43.2397,76.9241,2026-01-13,2026-12-15,278,1.6,"low-cost, indicative",827.0
+6199886,Avtomekhanikalyq kolledj,AirGradient,43.3049,76.9187,2026-01-13,2026-12-15,332,5.9,"low-cost, indicative",719.0
+6199887,Dostyq ş.a. (Muzammil meşiti),AirGradient,43.2239,76.8291,2026-01-13,2026-12-15,335,8.9,"low-cost, indicative",822.0
+6199888,№198 mektep,AirGradient,43.3183,76.9783,2026-01-13,2026-12-15,336,8.2,"low-cost, indicative",695.0
+6199889,№22 Qalalyq emhana,AirGradient,43.3046,76.853,2026-01-13,2026-12-15,308,8.6,"low-cost, indicative",725.0
+6199890,Bögenbai Batyr – Vereŝagin,AirGradient,43.2487,76.887,2026-01-13,2026-12-15,326,3.6,"low-cost, indicative",786.0
+6199891,Kojamqulov - Qarasai batyr,AirGradient,43.25005,76.9179,2026-01-13,2026-12-15,336,1.1,"low-cost, indicative",797.0
+6199892,"Boraldai, №212 Mektep",AirGradient,43.3247,76.8394,2026-01-13,2026-12-15,329,10.9,"low-cost, indicative",722.0
+6237373,Şuhov at. skver,AirGradient,43.2747,76.9808,2026-02-12,2026-12-15,306,4.7,"low-cost, indicative",772.0
+6237374,Sharipov St.- Raimbek St. cross,AirGradient,43.2456,76.8348,2026-02-12,2026-12-15,293,7.8,"low-cost, indicative",771.0
+6237375,Şanyraq 2 (Baldáuren k-si),AirGradient,43.2904,76.8507,2026-02-12,2026-12-15,306,7.7,"low-cost, indicative",735.0
+6237376,Samğau ş.a. (Kokorai k-si),AirGradient,43.2706,76.8612,2026-02-12,2026-12-15,301,6.0,"low-cost, indicative",751.0
+6237377,Süyinbai 487,AirGradient,43.358233,76.97941,2026-02-12,2026-12-15,306,12.4,"low-cost, indicative",668.0
+6237378,Saudakent (Kazakov k-si),AirGradient,43.2668,76.8949,2026-02-12,2026-12-15,306,3.3,"low-cost, indicative",757.0
+6237379,Sūltan-Qorǵan (Bespaqov k-si),AirGradient,43.3167,76.9266,2026-02-12,2026-12-15,305,7.1,"low-cost, indicative",705.0
+6237380,Süıınbai – Musorgskiı,AirGradient,43.2851,76.9481,2026-02-12,2026-12-15,299,3.8,"low-cost, indicative",739.0
+6237427,Vagjanov - Jansugurov k-si,AirGradient,43.3054,76.9312,2026-02-12,2026-12-15,306,5.8,"low-cost, indicative",713.0
+6237428,Turğyt Özal – Yesenzhanov,AirGradient,43.2406,76.8824,2026-02-12,2026-12-15,306,4.2,"low-cost, indicative",806.0
+6237429,Tastybulaq (ST Qanat),AirGradient,43.1636,76.8097,2026-02-12,2026-10-01,220,14.0,"low-cost, indicative",1054.0
+6237430,Tausamaly,AirGradient,43.1732,76.8317,2026-02-12,2026-10-20,235,12.0,"low-cost, indicative",1014.0
+6237431,Zhas Qanat aud. (Khmelnitskiy k-si.),AirGradient,43.3177,76.9839,2026-02-12,2026-12-15,306,8.4,"low-cost, indicative",693.0
+6249730,Wellness Club Luxor,AirGradient,43.2083,76.96651,2026-02-23,2026-12-15,197,5.7,"low-cost, indicative",1037.0
+6253643,Nurly-Tan 37,AirGradient,43.213101,76.7950629,2026-02-27,2026-12-15,290,11.9,"low-cost, indicative",805.0
+6255304,Duisenova 25,AirGradient,43.25586,76.88555,2026-02-28,2026-12-15,259,3.7,"low-cost, indicative",771.0
+6353999,Alma City 5,AirGradient,43.2167,76.7743,2026-05-18,2026-12-15,206,13.3,"low-cost, indicative",788.0
+6367666,Malaya Stanitsa (Bestujev k-si),AirGradient,43.281123,76.970665,2026-05-21,2026-12-15,171,4.5,"low-cost, indicative",747.0
+6398066,Qurylys bazary (Taraz k-si),AirGradient,43.3052,77.0062,2026-06-11,2026-08-31,77,8.4,"low-cost, indicative",707.0
+6465557,Hunter shooting club,AirGradient,43.383170386230546,76.98219747156817,2026-07-29,2026-12-15,120,15.1,"low-cost, indicative",650.0
+6465558,№82 mektep,AirGradient,43.25083615665919,76.84691125082725,2026-07-29,2026-12-15,124,6.8,"low-cost, indicative",765.0
+6552331,Maiak alani,AirGradient,43.336457,76.993133,2026-12-02,2026-12-15,13,10.6,"low-cost, indicative",680.0

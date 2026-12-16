@@ -1,0 +1,4 @@
+provider,scope,sensors,paired_days,median_uncorrected_ratio,median_corrected_ratio,median_uncorrected_bias,median_corrected_bias,median_r
+AirGradient,all,1,331,1.45,0.84,11.0,-3.8,0.94
+Clarity,all,33,8935,1.12,0.62,2.3,-8.5,0.71
+Clarity,within 5 km,6,1733,1.08,0.59,2.2,-10.4,0.84

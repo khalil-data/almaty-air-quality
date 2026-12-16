@@ -1,0 +1,98 @@
+{
+  "rows": 1110,
+  "folds": 6,
+  "test_days": 555,
+  "test_start": "2024-04-12",
+  "test_end": "2025-11-13",
+  "best_model": "gradient_boosting",
+  "metrics": [
+    {
+      "model": "persistence",
+      "mae": 7.79,
+      "rmse": 13.75,
+      "mae_vs_persistence_pct": 0.0,
+      "alert_precision": 0.69,
+      "alert_recall": 0.69
+    },
+    {
+      "model": "seasonal_naive",
+      "mae": 10.62,
+      "rmse": 19.29,
+      "mae_vs_persistence_pct": -36.3,
+      "alert_precision": 0.6,
+      "alert_recall": 0.59
+    },
+    {
+      "model": "ridge",
+      "mae": 6.96,
+      "rmse": 11.67,
+      "mae_vs_persistence_pct": 10.6,
+      "alert_precision": 0.76,
+      "alert_recall": 0.76
+    },
+    {
+      "model": "gradient_boosting",
+      "mae": 6.87,
+      "rmse": 11.94,
+      "mae_vs_persistence_pct": 11.8,
+      "alert_precision": 0.79,
+      "alert_recall": 0.76
+    }
+  ],
+  "folds_detail": [
+    {
+      "fold": 1,
+      "start": "2024-04-12",
+      "end": "2024-07-12",
+      "days": 92,
+      "persistence_mae": 3.16,
+      "ridge_gain_pct": 3.0,
+      "gradient_boosting_gain_pct": 10.0
+    },
+    {
+      "fold": 2,
+      "start": "2024-07-13",
+      "end": "2024-11-03",
+      "days": 93,
+      "persistence_mae": 3.28,
+      "ridge_gain_pct": 3.7,
+      "gradient_boosting_gain_pct": 4.7
+    },
+    {
+      "fold": 3,
+      "start": "2024-11-04",
+      "end": "2025-02-03",
+      "days": 92,
+      "persistence_mae": 20.85,
+      "ridge_gain_pct": 15.7,
+      "gradient_boosting_gain_pct": 20.5
+    },
+    {
+      "fold": 4,
+      "start": "2025-02-04",
+      "end": "2025-05-07",
+      "days": 93,
+      "persistence_mae": 10.58,
+      "ridge_gain_pct": 5.0,
+      "gradient_boosting_gain_pct": -1.8
+    },
+    {
+      "fold": 5,
+      "start": "2025-05-08",
+      "end": "2025-08-07",
+      "days": 92,
+      "persistence_mae": 3.47,
+      "ridge_gain_pct": -6.9,
+      "gradient_boosting_gain_pct": 13.6
+    },
+    {
+      "fold": 6,
+      "start": "2025-08-08",
+      "end": "2025-11-13",
+      "days": 93,
+      "persistence_mae": 5.42,
+      "ridge_gain_pct": 21.5,
+      "gradient_boosting_gain_pct": 9.2
+    }
+  ]
+}

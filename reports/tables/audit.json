@@ -1,0 +1,10 @@
+{
+  "hours_in_window": 45625,
+  "valid_hours": 31975,
+  "valid_hours_pct": 70.1,
+  "flagged_impossible": 0,
+  "flagged_spike": 5,
+  "flagged_stuck": 0,
+  "complete_days": 1310,
+  "days_in_window": 1901
+}

@@ -1,0 +1,143 @@
+{
+  "complete_days": 1310,
+  "mean_pm25": 30.0,
+  "share_days_above_who_24h_pct": 56.1,
+  "days_above_who_24h": 735,
+  "days_above_75": 120,
+  "mean_x_who_annual": 6.0,
+  "worst_month": 1,
+  "worst_month_mean": 68.6,
+  "best_month": 8,
+  "best_month_mean": 10.1,
+  "heating_peak_hour": 14,
+  "heating_peak_hour_mean": 62.3,
+  "heating_trough_hour": 5,
+  "heating_trough_hour_mean": 27.5,
+  "heating_effect": {
+    "raw": {
+      "name": "Heating season, no controls",
+      "coef": 1.0607,
+      "ci_low": 0.9339,
+      "ci_high": 1.1875,
+      "pct": 188.8288,
+      "pct_low": 154.4298,
+      "pct_high": 227.8786,
+      "p_value": 0.0,
+      "n_days": 1288
+    },
+    "weather": {
+      "name": "Heating season, weather controls",
+      "coef": 0.3733,
+      "ci_low": 0.2746,
+      "ci_high": 0.4719,
+      "pct": 45.2467,
+      "pct_low": 31.606,
+      "pct_high": 60.3012,
+      "p_value": 0.0,
+      "n_days": 1288
+    },
+    "shoulder": {
+      "name": "Heating switch, +/-30 days only",
+      "coef": 0.3471,
+      "ci_low": 0.2416,
+      "ci_high": 0.4526,
+      "pct": 41.4969,
+      "pct_low": 27.3309,
+      "pct_high": 57.2388,
+      "p_value": 0.0,
+      "n_days": 470
+    }
+  },
+  "weekend_effect": {
+    "name": "Weekend vs weekday, weather and month controls",
+    "coef": 0.0456,
+    "ci_low": -0.0055,
+    "ci_high": 0.0967,
+    "pct": 4.666,
+    "pct_low": -0.546,
+    "pct_high": 10.1511,
+    "p_value": 0.0801,
+    "n_days": 1288
+  },
+  "worst_episode": {
+    "start": "2020-12-24",
+    "end": "2020-12-29",
+    "days": 6,
+    "mean_pm25": 154.0,
+    "peak_day_pm25": 222.0,
+    "mean_temp_c": -6.2,
+    "mean_wind_ms": 1.08
+  },
+  "who_by_year": [
+    {
+      "year": 2020,
+      "days_in_window": 122,
+      "complete_days": 84,
+      "days_above_who_24h": 68,
+      "days_above_75": 18,
+      "mean_pm25": 50.7,
+      "share_above_who_24h_pct": 81.0,
+      "annual_mean_x_who": 10.1
+    },
+    {
+      "year": 2021,
+      "days_in_window": 365,
+      "complete_days": 122,
+      "days_above_who_24h": 77,
+      "days_above_75": 24,
+      "mean_pm25": 43.3,
+      "share_above_who_24h_pct": 63.1,
+      "annual_mean_x_who": 8.7
+    },
+    {
+      "year": 2022,
+      "days_in_window": 365,
+      "complete_days": 146,
+      "days_above_who_24h": 127,
+      "days_above_75": 20,
+      "mean_pm25": 38.7,
+      "share_above_who_24h_pct": 87.0,
+      "annual_mean_x_who": 7.7
+    },
+    {
+      "year": 2023,
+      "days_in_window": 365,
+      "complete_days": 299,
+      "days_above_who_24h": 142,
+      "days_above_75": 21,
+      "mean_pm25": 25.9,
+      "share_above_who_24h_pct": 47.5,
+      "annual_mean_x_who": 5.2
+    },
+    {
+      "year": 2024,
+      "days_in_window": 366,
+      "complete_days": 344,
+      "days_above_who_24h": 157,
+      "days_above_75": 16,
+      "mean_pm25": 24.1,
+      "share_above_who_24h_pct": 45.6,
+      "annual_mean_x_who": 4.8
+    },
+    {
+      "year": 2025,
+      "days_in_window": 318,
+      "complete_days": 315,
+      "days_above_who_24h": 164,
+      "days_above_75": 21,
+      "mean_pm25": 25.6,
+      "share_above_who_24h_pct": 52.1,
+      "annual_mean_x_who": 5.1
+    }
+  ],
+  "best_covered_year": {
+    "year": 2024.0,
+    "days_in_window": 366.0,
+    "complete_days": 344.0,
+    "days_above_who_24h": 157.0,
+    "days_above_75": 16.0,
+    "mean_pm25": 24.1,
+    "share_above_who_24h_pct": 45.6,
+    "annual_mean_x_who": 4.8
+  }
+}

@@ -1,0 +1,4 @@
+name,coef,ci_low,ci_high,pct,pct_low,pct_high,p_value,n_days
+"Heating season, no controls",1.0607,0.9339,1.1875,188.8288,154.4298,227.8786,0.0,1288
+"Heating season, weather controls",0.3733,0.2746,0.4719,45.2467,31.606,60.3012,0.0,1288
+"Heating switch, +/-30 days only",0.3471,0.2416,0.4526,41.4969,27.3309,57.2388,0.0,470
