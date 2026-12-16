@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "airq"
+version = "1.0.0"
+description = "Almaty PM2.5: data audit, heating season effect and next-day forecast."
+authors = [{ name = "Kamal Khalil" }]
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-include = ["*.ipynb"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "NPY", "PD", "RUF"]
+# µ and ³ are units, not typos; unstack reads clearer than pivot_table for one value column.
+ignore = ["RUF001", "RUF002", "RUF003", "PD010"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
